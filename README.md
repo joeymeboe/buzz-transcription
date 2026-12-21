@@ -6,7 +6,7 @@ Give the next agent this request, replacing the two paths.
 
 ## First run
 
-1. Sign in to GitHub with access to this private repo. Use Code → Download ZIP and extract everything, or run `git clone https://github.com/joeymeboe/buzz-transcription.git`. Open PowerShell in the folder containing repair.py.
+1. Open [the public repository](https://github.com/joeymeboe/buzz-transcription). Use Code → Download ZIP and extract everything, or run `git clone https://github.com/joeymeboe/buzz-transcription.git`. Open PowerShell in the folder containing repair.py.
 2. Install [Python for Windows](https://www.python.org/downloads/windows/) 3.13 with Python on PATH. Reopen PowerShell and run `python.exe --version`. No pip packages are needed.
 3. Install the Windows build of [Buzz 1.4.5](https://github.com/chidiwilliams/buzz/releases/tag/v1.4.5) for the current user. This is the version used on the original PC. Keep all installer parts together if split. The scripts expect these locations. If installed elsewhere, adjust BUZZ and FFMPEG in repair.py.
 
