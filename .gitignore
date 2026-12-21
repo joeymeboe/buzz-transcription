@@ -1,0 +1,8 @@
+*
+!/.gitignore
+!/README.md
+!/AGENTS.md
+!/Choose audio.cmd
+!/repair.py
+!/select.ps1
+!/check.py
